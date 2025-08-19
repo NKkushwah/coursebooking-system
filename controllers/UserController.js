@@ -1,6 +1,7 @@
 const UserModel=require("../models/user")
 const bcrypt = require('bcrypt');
 const jwt=require("jsonwebtoken")
+
 class UserController{
     static register = async(req,res)=>{
         try {
